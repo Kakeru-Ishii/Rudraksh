@@ -1,0 +1,10 @@
+#ifndef PQCLEAN_RUDRAKSHKEMPOLY64_CLEAN_NTT_H
+#define PQCLEAN_RUDRAKSHKEMPOLY64_CLEAN_NTT_H
+
+#include "params.h"
+#include <stdint.h>
+
+void PQCLEAN_RUDRAKSHKEMPOLY64_CLEAN_ntt(int16_t r[RUDRAKSH_N]);
+void PQCLEAN_RUDRAKSHKEMPOLY64_CLEAN_invntt(int16_t r[RUDRAKSH_N]);
+
+#endif
